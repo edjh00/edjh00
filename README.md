@@ -1,4 +1,10 @@
 
+<div align="center">
+  <img src="./banner-edjh00.webp" alt="Banner" width="100%" />
+</div>
+
+<br>
+
 ## Tecnologías
 
 ### Languages
