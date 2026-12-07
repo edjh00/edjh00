@@ -1,5 +1,5 @@
 
-## Technologies I Work With
+## Technologías
 
 ### Languages
 
@@ -55,7 +55,7 @@
   </a>
 </p>
 
-### Databases & Cloud
+### Base de datos
 
 <p align="left">
   <a href="https://www.mysql.com/">
@@ -72,7 +72,7 @@
   </a>
 </p>
 
-### Mobile Development
+### Desarrollo Móvil
 
 <p align="left">
   <a href="https://developer.android.com/studio">
@@ -80,7 +80,7 @@
   </a>
 </p>
 
-### Tools & Platforms
+### Herramientas y Plataformas
 
 <p align="left">
   <a href="https://git-scm.com/">
