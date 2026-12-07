@@ -1,5 +1,5 @@
 
-## Technologías
+## Tecnologías
 
 ### Languages
 
